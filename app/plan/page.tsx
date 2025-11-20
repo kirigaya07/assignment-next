@@ -113,7 +113,7 @@ export default function PlanPage() {
               Your Personalized Fitness Plan
             </h1>
             <p className="text-muted-foreground">
-              Welcome, {profile.name}! Here's your custom plan.
+              Welcome, {profile.name}! Here&apos;s your custom plan.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
